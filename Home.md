@@ -1,48 +1,48 @@
-# Software Design Project Wiki
+# Wiki voor Software Ontwerp Project
 ## Project Overzicht
-Dit software ontwerpproject was een gezamenlijke inspanning tussen Willem-Arie en Ricardo. Het project omvat de ontwikkeling van een systeem met behulp van microservices-architectuur, met de nadruk op het implementeren van ontwerppatronen om modulariteit, flexibiliteit en onderhoudbaarheid te verbeteren.
+Dit project voor softwareontwerp is gemaakt door Willem-Arie en Ricardo. We hebben een systeem gebouwd met design patterns, zodat het makkelijker is de code te schrijven en te onderhouden.
 
 ## Microservices Verdeling
-De microservices in ons project zijn als volgt georganiseerd:
+Onze microservices zijn als volgt verdeeld:
 
 ## Bijdragen van Willem-Arie:
-### Builder Pattern
-Verantwoordelijk voor het stapsgewijs construeren van complexe objecten.
-### Strategy Pattern
-Implementeert een familie van algoritmes en maakt ze onderling verwisselbaar.
-### Proxy Pattern
-Treedt op als een vervanger voor een ander object om toegang te controleren, aanvullende functionaliteit te bieden of als een tijdelijke aanduiding te dienen.
+### Builder Pattern 
+Bouwt complexe dingen stap voor stap.
+### Strategy Pattern 
+Gebruikt verschillende manieren om taken uit te voeren.
+### Proxy Pattern 
+Werkt als een soort tussenpersoon om toegang tot dingen te controleren.
 ## Bijdragen van Ricardo:
-### Singleton Pattern
-Zorgt ervoor dat een klasse slechts één instantie heeft en biedt een wereldwijd toegangspunt ernaar.
+### Singleton Pattern 
+Zorgt ervoor dat er maar één exemplaar van iets is.
 ### Observer Pattern 
-Definieert een één-op-veel afhankelijkheid tussen objecten, zodat wanneer één object van toestand verandert, al zijn afhankelijken automatisch worden genotificeerd en bijgewerkt.
+Zorgt ervoor dat als iets verandert, andere dingen dat meteen weten.
 ### Decorator Pattern 
-Maakt het mogelijk gedrag aan een individueel object toe te voegen, statisch of dynamisch, zonder het gedrag van andere objecten van dezelfde klasse te beïnvloeden.
-## Implementatie van Ontwerppatronen
+Voegt extra functies toe aan dingen zonder ze te verwarren.
+## Gebruikte Ontwerppatronen
 ### 1. Builder Pattern
 Beschrijving:
-Het Builder Pattern wordt geïmplementeerd in de "Builder Pattern Microservice", waar complexe objecten stap voor stap worden geconstrueerd. Dit patroon zorgt voor een duidelijke scheiding tussen de constructie van een object en de representatie ervan.
+Het Builder Pattern wordt gebruikt in de "Builder Pattern Microservice" om ingewikkelde dingen stap voor stap te bouwen.
 
 ### 2. Strategy Pattern
 Beschrijving:
-De "Strategy Pattern Microservice" implementeert het Strategy Pattern, dat een familie van algoritmes definieert, elk algoritme inkapselt en ze onderling verwisselbaar maakt. Het stelt de client in staat het geschikte algoritme op runtime te kiezen.
+De "Strategy Pattern Microservice" gebruikt het Strategy Pattern, waarmee we dingen op verschillende manieren kunnen doen.
 
 ### 3. Proxy Pattern
 Beschrijving:
-De "Proxy Pattern Microservice" fungeert als een vervanger voor een ander object en controleert de toegang ertoe. Dit patroon wordt gebruikt om een extra laag controle toe te voegen over de toegang tot het echte object.
+De "Proxy Pattern Microservice" doet alsof hij iets anders is om te controleren wie er toegang heeft.
 
 ### 4. Singleton Pattern
 Beschrijving:
-De "Singleton Pattern Microservice" zorgt ervoor dat een klasse slechts één instantie heeft en biedt een wereldwijd toegangspunt ernaar. Dit patroon wordt toegepast om de instantiatie van een klasse te controleren en te beperken tot één enkele instantie.
+De "Singleton Pattern Microservice" zorgt ervoor dat we maar één exemplaar van iets hebben, zodat het niet in de war raakt.
 
 ### 5. Observer Pattern
 Beschrijving:
-De "Observer Pattern Microservice" definieert een één-op-veel afhankelijkheid tussen objecten. Wanneer de toestand van één object verandert, worden al zijn afhankelijken automatisch genotificeerd en bijgewerkt. Dit patroon wordt toegepast om een robuust mechanisme voor gebeurtenishandling tot stand te brengen.
+De "Observer Pattern Microservice" zorgt ervoor dat als iets verandert, andere dingen daarvan weten en zichzelf kunnen bijwerken.
 
 ### 6. Decorator Pattern
 Beschrijving:
-De "Decorator Pattern Microservice" maakt het mogelijk gedrag aan een individueel object toe te voegen, statisch of dynamisch, zonder het gedrag van andere objecten van dezelfde klasse te beïnvloeden. Dit patroon wordt gebruikt om de functionaliteit van objecten op een flexibele en herbruikbare manier uit te breiden.
+De "Decorator Pattern Microservice" voegt extra functies toe aan dingen zonder alles in de war te schoppen.
 
 ## Conclusie
-De integratie van deze ontwerppatronen in onze microservices-architectuur verbetert de algehele structuur van het systeem, waarbij codeherbruik, onderhoudbaarheid en flexibiliteit worden bevorderd. De samenwerking tussen Willem-Arie en Ricardo heeft geresulteerd in een goed ontworpen en modulair systeem dat gebruikmaakt van de kracht van verschillende ontwerppatronen.
+Door deze ontwerppatronen te gebruiken, is ons systeem makkelijker te begrijpen en aan te passen. Samenwerken tussen Willem-Arie en Ricardo heeft geleid tot een goed ontworpen systeem dat gebruikmaakt van handige manieren van programmeren.
